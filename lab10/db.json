@@ -1,0 +1,16 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "$2a$10$gTlM9g4Qlf2zfs0SnL/v.udRCUAaXDLpUdoaxDHq9P.jHbEWjUktK",
+      "role": "admin"
+    },
+    "user": {
+      "username": "user",
+      "password": "$2a$10$SBktL2p.08q1ea.zBXr2AeSq3gyhXc9Dg2wnQ8bGEu2jsY2OZaHx6",
+      "role": "user"
+    }
+  },
+  "items": {},
+  "next_id": 3
+}

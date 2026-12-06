@@ -1,0 +1,14 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "$2a$10$2bmzSMFl16ENU8ITu1B7ru7B6rBI9RgJ6Vcfe5C0pOEUrydLC1IQ6"
+    },
+    "kira": {
+      "username": "kira",
+      "password": "$2a$10$2gtvpkVezab1uF/jvVDiueriwVbrj8Az1ac9J88A3gCMQhh4ToEOa"
+    }
+  },
+  "items": {},
+  "next_id": 2
+}
